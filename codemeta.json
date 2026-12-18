@@ -1,0 +1,42 @@
+{
+  "@context": "https://w3id.org/codemeta/4.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Inductive biases of neural network modularity in spatial navigation",
+  "description": "Computational models, training procedures, and analysis workflows for investigating how neural network modularity influences learning and generalization in spatial navigation.",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Ruiyi",
+      "familyName": "Zhang"
+    }
+  ],
+  "codeRepository": "https://github.com/ryzhang1/Inductive_bias",
+  "identifier": "https://doi.org/10.5281/zenodo.10957522",
+  "softwareVersion": "1.0.0",
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "programmingLanguage": "Python",
+  "applicationCategory": "Computational Neuroscience",
+  "keywords": [
+    "NeuroAI",
+    "computational neuroscience",
+    "reinforcement learning",
+    "neural network modularity",
+    "spatial navigation",
+    "reproducible research"
+  ],
+  "softwareRequirements": [
+    "Python 3.8.8",
+    "PyTorch 1.10.0",
+    "Jupyter 1.0.0",
+    "scikit-learn 0.24.1",
+    "pandas 1.2.4",
+    "Matplotlib 3.5.3",
+    "SciPy 1.10.1",
+    "Astropy 4.2.1"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Inductive biases of neural network modularity in spatial navigation",
+    "identifier": "https://doi.org/10.1126/sciadv.adk1256"
+  }
+}
