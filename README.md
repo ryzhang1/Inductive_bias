@@ -1,6 +1,27 @@
 # Inductive biases of neural network modularity in spatial navigation
 
-This is a project exploring neural architectures for deep reinforcement learning agents. See [paper](https://www.science.org/doi/10.1126/sciadv.adk1256).
+This project investigates how the organization of neural networks
+influences their ability to learn and adapt to new situations.
+Inspired by the brain's organization into functionally specialized
+regions, we develop computational models to understand how
+neural network modularity supports efficient and flexible behavior.
+
+See the [published paper](https://doi.org/10.1126/sciadv.adk1256)
+and the [CMU Machine Learning Blog article](https://blog.ml.cmu.edu/2025/01/02/inductive-biases-of-neural-network-modularity-in-spatial-navigation/).
+
+**Software version:** v1.0.0
+
+**License:** [Apache-2.0](LICENSE)
+
+**Archived software:** [Zenodo](https://doi.org/10.5281/zenodo.10957522)
+
+**Research data:** [Dryad](https://doi.org/10.5061/dryad.jdfn2z3j3)
+
+**Open educational resource:** [Neuromatch Academy — Neural Network Modularity](https://neuroai.neuromatch.io/w2d1-tutorial3/)
+
+**Metadata and citation:** See [codemeta.json](codemeta.json)
+and [CITATION.cff](CITATION.cff).
+
 
 All the codes have been tested on Windows machines with Anaconda and CUDA-capable GPUs. The following instructions allow users to run codes in this repo based on the Windows+CUDA GPU system that has been used. However, in general, MacOS or Linux machines, with or without GPUs, should also work with slight modifications in the setup.
 
