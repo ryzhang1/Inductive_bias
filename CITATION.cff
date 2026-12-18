@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software and associated publication."
+title: "Inductive biases of neural network modularity in spatial navigation"
+type: software
+authors:
+  - given-names: Ruiyi
+    family-names: Zhang
+version: 1.0.0
+doi: 10.5281/zenodo.10957522
+license: Apache-2.0
+repository-code: "https://github.com/ryzhang1/Inductive_bias"
+preferred-citation:
+  type: article
+  title: "Inductive biases of neural network modularity in spatial navigation"
+  authors:
+    - given-names: Ruiyi
+      family-names: Zhang
+    - given-names: Xaq
+      family-names: Pitkow
+    - given-names: Dora E.
+      family-names: Angelaki
+  journal: Science Advances
+  year: 2024
+  volume: 10
+  issue: 29
+  doi: 10.1126/sciadv.adk1256
